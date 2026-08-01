@@ -42,4 +42,4 @@ async def on_voice_state_update(member, before, after):
     await voice.on_voice_update(member, before, after)
 
 
-bot.run("MTUzMjkwNjQ5NzI4MDA0OTI2Mw.GhhZrL.J1LqTogiBDc0OX0x0dDrTU26PM8bRCiKdlWosc")
+bot.run(TOKEN)
